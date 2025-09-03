@@ -1,0 +1,27 @@
+{
+  "name": "google-gclid-lookup",
+  "version": "0.0.1",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "lint": "eslint ./src/**/*.{js,jsx,ts,tsx}"
+  },
+  "author": "Innovixx <info@innovixx.co.uk>",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@innovixx/eslint-config": "^3.0.10",
+    "@types/node": "^24.3.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dayjs": "^1.11.18",
+    "dotenv": "^17.2.2",
+    "google-ads-api": "^21.0.1",
+    "googleapis": "^159.0.0",
+    "minimist": "^1.2.8"
+  }
+}
